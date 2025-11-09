@@ -1,0 +1,5 @@
+requests
+pytricia
+asn1crypto
+dnspython
+ipwhois

@@ -1,0 +1,1162 @@
+{
+  "pp1.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp2.example.net": {
+    "path_length": 6,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 6,
+    "num_nameservers": [
+      13,
+      6,
+      2,
+      13,
+      4,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      6,
+      2,
+      8,
+      4,
+      4
+    ],
+    "cdn_flag": false
+  },
+  "pp3.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      3
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      3
+    ],
+    "cdn_flag": false
+  },
+  "pp4.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      13,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      4
+    ],
+    "cdn_flag": false
+  },
+  "pp5.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      13,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      2
+    ],
+    "cdn_flag": true
+  },
+  "pp6.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      13,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp7.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp8.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      5,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      0
+    ],
+    "cdn_flag": false
+  },
+  "pp9.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      13,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp10.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      4,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp11.example.net": {
+    "path_length": 2,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      6
+    ],
+    "roa_protected_nameservers": [
+      8,
+      6
+    ],
+    "cdn_flag": false
+  },
+  "pp12.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      4
+    ],
+    "cdn_flag": false
+  },
+  "pp13.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      8,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      8,
+      2
+    ],
+    "cdn_flag": true
+  },
+  "pp14.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      5,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      4
+    ],
+    "cdn_flag": false
+  },
+  "pp15.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      4
+    ],
+    "cdn_flag": false
+  },
+  "pp16.example.net": {
+    "path_length": 6,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      3,
+      13,
+      13,
+      5
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      3,
+      8,
+      5,
+      5
+    ],
+    "cdn_flag": true
+  },
+  "pp17.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      6,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      6,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp18.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      8,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      8,
+      4
+    ],
+    "cdn_flag": false
+  },
+  "pp19.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      6,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      6,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp20.example.net": {
+    "path_length": 10,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 6,
+    "num_nameservers": [
+      13,
+      13,
+      4,
+      13,
+      13,
+      9,
+      13,
+      13,
+      8,
+      8
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      4,
+      8,
+      5,
+      9,
+      8,
+      5,
+      8,
+      8
+    ],
+    "cdn_flag": true
+  },
+  "pp21.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      13,
+      3
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      3
+    ],
+    "cdn_flag": false
+  },
+  "pp22.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      3
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      3
+    ],
+    "cdn_flag": false
+  },
+  "pp23.example.net": {
+    "path_length": 4,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      6,
+      5,
+      1
+    ],
+    "roa_protected_nameservers": [
+      8,
+      0,
+      1,
+      0
+    ],
+    "cdn_flag": false
+  },
+  "pp24.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      0
+    ],
+    "cdn_flag": false
+  },
+  "pp25.example.net": {
+    "path_length": 8,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      13,
+      4,
+      8,
+      13,
+      13,
+      4,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      4,
+      8,
+      8,
+      5,
+      4,
+      4
+    ],
+    "cdn_flag": true
+  },
+  "pp26.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      3,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      3,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp27.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      13,
+      1
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      0
+    ],
+    "cdn_flag": false
+  },
+  "pp28.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      4,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      4
+    ],
+    "cdn_flag": false
+  },
+  "pp29.example.net": {
+    "path_length": 6,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      3,
+      13,
+      13,
+      5
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      3,
+      8,
+      5,
+      5
+    ],
+    "cdn_flag": true
+  },
+  "pp30.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      4,
+      3
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      3
+    ],
+    "cdn_flag": false
+  },
+  "pp31.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      6,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      6,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp32.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      8,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp33.example.net": {
+    "path_length": 6,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 6,
+    "num_nameservers": [
+      13,
+      4,
+      3,
+      13,
+      4,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      3,
+      8,
+      4,
+      4
+    ],
+    "cdn_flag": false
+  },
+  "pp34.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      3,
+      3
+    ],
+    "roa_protected_nameservers": [
+      8,
+      3,
+      3
+    ],
+    "cdn_flag": false
+  },
+  "pp35.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp36.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 2,
+    "num_nameservers": [
+      13,
+      6,
+      5
+    ],
+    "roa_protected_nameservers": [
+      8,
+      0,
+      0
+    ],
+    "cdn_flag": false
+  },
+  "pp37.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 2,
+    "num_nameservers": [
+      13,
+      5,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp38.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      5,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp39.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      4,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp40.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      4,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp41.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      1
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      1
+    ],
+    "cdn_flag": false
+  },
+  "pp42.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      4,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp43.example.net": {
+    "path_length": 4,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 4,
+    "num_nameservers": [
+      13,
+      13,
+      3,
+      1
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      3,
+      1
+    ],
+    "cdn_flag": false
+  },
+  "pp44.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      6,
+      5
+    ],
+    "roa_protected_nameservers": [
+      8,
+      6,
+      5
+    ],
+    "cdn_flag": false
+  },
+  "pp45.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 2,
+    "num_nameservers": [
+      13,
+      4,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      1,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp46.example.net": {
+    "path_length": 6,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      5,
+      13,
+      13,
+      5
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      5,
+      8,
+      5,
+      5
+    ],
+    "cdn_flag": true
+  },
+  "pp47.example.net": {
+    "path_length": 9,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      4,
+      3,
+      13,
+      6,
+      3,
+      13,
+      13,
+      3
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      3,
+      8,
+      6,
+      3,
+      8,
+      5,
+      3
+    ],
+    "cdn_flag": false
+  },
+  "pp48.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      4,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp49.example.net": {
+    "path_length": 4,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      13,
+      2,
+      1
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      0,
+      1
+    ],
+    "cdn_flag": false
+  },
+  "pp50.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      13,
+      3
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      3
+    ],
+    "cdn_flag": false
+  },
+  "pp51.example.net": {
+    "path_length": 6,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      13,
+      3,
+      13,
+      13,
+      5
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      0,
+      8,
+      5,
+      5
+    ],
+    "cdn_flag": true
+  },
+  "pp52.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      3,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      3,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp53.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp54.example.net": {
+    "path_length": 4,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 4,
+    "num_nameservers": [
+      13,
+      13,
+      6,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      6,
+      4
+    ],
+    "cdn_flag": false
+  },
+  "pp55.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      4,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp56.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      6,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      6,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp57.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      2
+    ],
+    "cdn_flag": true
+  },
+  "pp58.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      13,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp59.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      6,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      6,
+      1
+    ],
+    "cdn_flag": false
+  },
+  "pp60.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      6,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      6,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp61.example.net": {
+    "path_length": 10,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 6,
+    "num_nameservers": [
+      13,
+      13,
+      4,
+      13,
+      13,
+      9,
+      13,
+      13,
+      8,
+      8
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      4,
+      8,
+      5,
+      9,
+      8,
+      5,
+      8,
+      8
+    ],
+    "cdn_flag": true
+  },
+  "pp62.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      8,
+      1
+    ],
+    "roa_protected_nameservers": [
+      8,
+      8,
+      1
+    ],
+    "cdn_flag": false
+  },
+  "pp63.example.net": {
+    "path_length": 9,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      4,
+      4,
+      13,
+      13,
+      3,
+      13,
+      13,
+      3
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      4,
+      8,
+      5,
+      0,
+      8,
+      5,
+      0
+    ],
+    "cdn_flag": false
+  },
+  "pp64.example.net": {
+    "path_length": 3,
+    "dnssec_protected": false,
+    "dnssec_breakpoint": 3,
+    "num_nameservers": [
+      13,
+      4,
+      2
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      2
+    ],
+    "cdn_flag": false
+  },
+  "pp65.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      4,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      4,
+      4
+    ],
+    "cdn_flag": false
+  },
+  "pp66.example.net": {
+    "path_length": 3,
+    "dnssec_protected": true,
+    "dnssec_breakpoint": 0,
+    "num_nameservers": [
+      13,
+      13,
+      4
+    ],
+    "roa_protected_nameservers": [
+      8,
+      5,
+      4
+    ],
+    "cdn_flag": false
+  }
+}
